@@ -279,7 +279,7 @@ export const PROJECTS = [
     description:
       'A modern YouTube Clone built with Next.js 15, React 19, TypeScript, and Tailwind CSS, featuring video discovery, authentication, responsive design, and scalable full-stack architecture. ',
     image: "/projects/project-6.png",
-    link: "https://youtube-v2.vercel.app/studio",
+    link: "https://youtube-v2.vercel.app",
   },
 
   {
